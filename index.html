@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+ 
+   <header class="navbar">
+    <a href="#" class="logo">Portfolio</a>
+    <div class="menu-icon" onclick="toggleMenu()">
+        <i class='bx bx-menu'></i>
+    </div>
+    <ul id="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobby</a></li>
+    </ul>
+</header>
+
+    <section class="home" id="home">
+        <div class="home-info">
+            <h1>Hi, I'm Tanjila Tabassum</h1>
+            <h2>
+                <span style="--i:4;" data-text="Student">Student</span>
+                <span style="--i:3;" data-text="YouTuber">YouTuber</span>
+                <span style="--i:2;" data-text="Developer">Developer</span>
+                <span style="--i:1;" data-text="Web Designer">Web Designer</span>
+            </h2>
+            <p>I'm a Computer Science and Engineering student at the University of Asia Pecific, demonstrates exceptional technology and problem solving. My proactive approach to learning and collabolative spirit make me a contributor within the academic community.</p> 
+            
+            <div class="btn-sci">
+                <div class="sci">
+                    <a href="https://github.com/TanjilaTabassum" target="_blank"><i class='bx bxl-github'></i></a>
+                    <a href="https://www.linkedin.com/in/tanjila-tabassum-13b6943b6/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://x.com/min_tangerine_" target="_blank"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.facebook.com/tabassum.nabila.961/" target="_blank"><i class='bx bxl-facebook'></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="Me.jpg" alt="Profile"> </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+
+    <!-- Education Section -->
+<section class="education" id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-container">
+        <div class="edu-box">
+            <h3>BSc in Computer Science</h3>
+            <p>University of Asia Pacific</p>
+            <span>2023 - Present</span>
+        </div>
+
+        <div class="edu-box">
+            <h3>Higher Secondary Certificate</h3>
+            <p>Viquarunnisa Noon School & College</p>
+            <span>2020 - 2022</span>
+        </div>
+
+        <div class="edu-box">
+            <h3>Secondary School Certificate</h3>
+            <p> Viquarunnisa Noon School & College</p>
+            <span>2018 - 2020</span>
+        </div>
+    </div>
+</section>
+
+
+<!-- Skills Section -->
+<section class="skills" id="skills">
+
+    <h2 class="section-title">Skill</h2>
+
+    <div class="skill-container">
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="skill-bar">
+                <div class="skill-level html"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="skill-bar">
+                <div class="skill-level css"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="skill-bar">
+                <div class="skill-level js"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>C Programming</p>
+            <div class="skill-bar">
+                <div class="skill-level c"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    
+    <div class="project-container">
+        <div class="project-box">
+            <img src="sql.png" alt="Project 1">
+            <h3>SQL Project</h3>
+            <p>Airline Reservation System using MySQL</p>
+    
+        </div>
+
+        <div class="project-box">
+            <img src="alu.jpg" alt="Project 2">
+            <h3>DLD Project</h3>
+            <p>4 bit Arithmetic Logic Unit</p>
+            
+        </div>
+    </div>
+</section>
+
+<section class="hobbies" id="hobbies">
+  <h2 class="section-title">Hobby</h2>
+
+  <div class="hobby-container">
+    <div class="hobby-box">
+      <img src="code.webp" alt="Coding" class="hobby-img">
+      <i class='bx bx-code-alt'></i>
+      <h3>Coding</h3>
+      <p>Building web applications and solving problems through code.</p>
+    </div>
+
+    <div class="hobby-box">
+      <img src="read.jpg" alt="Reading" class="hobby-img">
+      <i class='bx bx-book'></i>
+      <h3>Reading</h3>
+      <p>Exploring new worlds and gaining knowledge through books.</p>
+    </div>
+
+    <div class="hobby-box">
+      <img src="music.jpg" alt="Music" class="hobby-img">
+      <i class='bx bx-music'></i>
+      <h3>Music</h3>
+      <p>Finding rhythm and peace in my favorite playlists.</p>
+    </div>
+
+    <div class="hobby-box">
+      <img src="game.jpg" alt="Gaming" class="hobby-img">
+      <i class='bx bx-game'></i>
+      <h3>Gaming</h3>
+      <p>Challenging myself in virtual worlds and competitive play.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <div class="contact-box info-box">
+            <h2>Contact Info</h2>
+            <div class="info-item">
+                <i class="bx bx-map"></i>
+                <p>Azimpur, Dhaka, Bangladesh</p>
+            </div>
+            <div class="info-item">
+                <i class="bx bx-phone"></i>
+                <p>01799861012</p>
+            </div>
+            <div class="info-item">
+                <i class="bx bx-envelope"></i>
+                <p>23201015@uap-bd.edu</p>
+            </div>
+        </div>
+
+        <form class="contact-box form-box" id="contactForm" action="https://formspree.io/f/mdawgvzo" method="POST">
+    <h2>Send a Message</h2>
+    
+    <div class="input-group">
+        <input type="text" name="name" required placeholder=" ">
+        <label>Name</label>
+    </div>
+    
+    <div class="input-group">
+        <input type="email" name="email" required placeholder=" ">
+        <label>Email</label>
+    </div>
+    
+    <div class="input-group">
+        <textarea name="message" required placeholder=" "></textarea>
+        <label>Message</label>
+    </div>
+    
+    <button type="submit" id="submitBtn">Send Now</button>
+</form>
+
+    </div>
+</section>
+<script>
+    const form = document.getElementById("contactForm");
+
+    form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const formData = new FormData(form);
+        
+        try {
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: formData,
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                form.reset();
+                alert("Message Sent Successfully!");
+            } else {
+                alert("Error: Could not send message.");
+            }
+        } catch (error) {
+            alert("Network error. Please try again.");
+        }
+    });
+</script>
+
+<footer class="footer">
+  <div class="footer-content">
+    <p>Created By Tanjila Tabassum | &copy; 2026 All rights reserved.</p>
+  </div>
+  <a href="#" class="top-btn">&#8679;</a>
+</footer>
+
+
+<script>
+    function toggleMenu() {
+        const navList = document.getElementById('nav-list');
+        navList.classList.toggle('active');
+        console.log("Menu toggled!"); 
+    }
+</script>
+
+<div id="imageModal" class="modal">
+    <span class="close-modal">&times;</span>
+    <img class="modal-content" id="fullImage">
+</div>
+
+<script>
+    const modal = document.getElementById("imageModal");
+    const modalImg = document.getElementById("fullImage");
+    const closeBtn = document.querySelector(".close-modal");
+
+    // প্রজেক্ট বক্সের ইমেজগুলোতে ক্লিক ইভেন্ট অ্যাড করা
+    document.querySelectorAll('.project-box img').forEach(img => {
+        img.onclick = function() {
+            modal.style.display = "flex";
+            modalImg.src = this.src;
+        }
+    });
+
+    // ক্লোজ বাটনে ক্লিক করলে
+    closeBtn.onclick = function() {
+        modal.style.display = "none";
+    }
+
+    // ব্যাকগ্রাউন্ডে ক্লিক করলে
+    window.onclick = function(event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+
+
+</body>
+</html>
